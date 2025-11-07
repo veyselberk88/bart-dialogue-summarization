@@ -1,0 +1,24 @@
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore model files and large local data
+*.zip
+*.bin
+*.pth
+*.h5
+
+# Ignore Colab environment and drive mounts (if any)
+drive/
+sample_data/
+
+# Ignore VSCode project settings
+.vscode/
+
+# Ignore generated folders
+__output__/
+output/
+temp/
